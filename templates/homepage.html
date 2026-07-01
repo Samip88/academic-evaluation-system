@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>Academic Evaluation System</title>
+		<link rel="stylesheet" href="{% static 'css/style.css' %}">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+		<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+	</head>
+	<body>
+		<header>
+			<nav class="header">
+				
+				<div class="Logo">
+					<a href="{% url 'homepage' %}"><h1 class="animate__animated animate__bounce">S R S</h1></a>
+				</div>
+				<div class="menu">
+					<a href="{% url 'homepage' %}" class="test">Home</a>
+					<a href="#" data-toggle="modal" data-target="#myModal" >Login</a>
+				</div>
+				
+			</nav>
+			<main >
+				<section>
+					<h1>Academic Evaluation </h1>
+					<h1>System</h1>
+					
+					<div class="sad">
+						<div class="container">
+							<!-- Button to Open the Modal -->
+							<a href="#" class="buttonone" data-toggle="modal" data-target="#myModal">Login</a>
+							</div>
+
+					  
+						
+					  
+														<!-- The Modal -->
+							<div class="modal fade" id="myModal">
+								<div class="modal-dialog">
+								<div class="modal-content">
+								
+									<!-- Modal Header -->
+									<div class="modal-header">
+									<h4 class="modal-title">Select Your Role to Login</h4>
+									<button type="button" class="close" data-dismiss="modal">&times;</button>
+									</div>
+									
+									<!-- Modal body -->
+									<div class="modal-body">
+									<a href="{% url 'admin:index' %}"> Admin </a> | <a href="{% url 'register_view' %}"> Student </a>
+									</div>
+									
+									<!-- Modal footer -->
+									<div class="modal-footer">
+									<button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+									</div>
+									
+								</div>
+								</div>
+							</div>
+						</div>
+						
+					</div>
+					  
+
+
+
+
+					
+				</section>
+		
+
+				</main>
+		</header>
+
+
+	</body>
+</html>

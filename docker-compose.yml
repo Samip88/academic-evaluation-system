@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: .
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      DJANGO_DEBUG: "true"
+      DJANGO_ALLOWED_HOSTS: "127.0.0.1,localhost,testserver"
+      SQLITE_PATH: "/app/data/db.sqlite3"
+    volumes:
+      - sqlite_data:/app/data
+
+volumes:
+  sqlite_data:
